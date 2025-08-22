@@ -1,0 +1,82 @@
+# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
+# 数据文件夹
+data/
+
+# 训练结果和模型文件
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.pkl
+*.model
+
+# 四个网络目录保留，不忽略
+# Mynet_pytorch/
+# Pointnet_Pointnet2_pytorch/
+# pointnet_torch_advanced/ 
+# RandLA-Net-pytorch/
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 环境和依赖
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+logs/
+runs/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 点云文件（通常很大）
+*.ply
+*.pcd
+*.las
+*.xyz
+
+# 图像文件（如果不需要版本控制）
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.gif
+
+# 压缩文件
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# 其他大文件
+*.npy
+*.npz
+*.txt
+!README.txt
+!requirements.txt
